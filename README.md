@@ -12,7 +12,7 @@ engineering data.
 - **Learning now:** writing Python by hand (not just with Claude Code), and fine-tuning
   small models with MLX on Apple Silicon.
 
-[LinkedIn](https://www.linkedin.com/in/eric-verbrugge) · en.verbrugge@live.nl
+[LinkedIn](https://www.linkedin.com/in/eric-verbrugge) 
 
 ### Pinned below
 - **Galileo:** personal agent with graph memory and local-model routing
